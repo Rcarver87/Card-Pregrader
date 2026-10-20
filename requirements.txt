@@ -1,0 +1,4 @@
+# Versions used to build Card Pregrader 1.2.0 (Python 3.12, Apple Silicon Mac)
+numpy==2.5.4
+opencv-python-headless==5.0.0.93
+PySide6==6.12.0
